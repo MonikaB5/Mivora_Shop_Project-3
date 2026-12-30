@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MivoraShop — Premium Royal Blue E-Commerce</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23123F8C'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Arial,sans-serif' font-size='36' font-weight='800' fill='%2338BDF8'%3EM%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="/css/styles.css?v=4">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="nav-inner">
+        <a class="brand" href="#/">
+            <span class="brand-badge">M</span>
+            <span class="brand-text">
+                <strong>Mivora<span>Shop</span></strong>
+                <small>CURATED EVERYDAY LUXURY</small>
+            </span>
+        </a>
+
+        <nav class="nav-links" id="navLinks"></nav>
+
+        <div class="nav-actions" id="navActions"></div>
+
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Menu" onclick="toggleMobileNav()">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<div id="notifDrawer" class="notif-drawer hidden">
+    <div class="notif-head">
+        <strong>Notifications</strong>
+        <button class="link-btn" onclick="markAllNotificationsRead()">Mark all read</button>
+    </div>
+    <div id="notifList" class="notif-list"></div>
+</div>
+
+<main id="app" class="app-shell">
+    <div class="loading-state">
+        <div class="spinner"></div>
+        <p>Loading MivoraShop…</p>
+    </div>
+</main>
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <div class="footer-brand">
+            <a class="brand brand-light" href="#/">
+                <span class="brand-badge">M</span>
+                <span class="brand-text">
+                    <strong>Mivora<span>Shop</span></strong>
+                    <small>CURATED EVERYDAY LUXURY</small>
+                </span>
+            </a>
+            <p>A modern multi-vendor marketplace bringing together handcrafted jewellery, kitchen essentials, and home organizers — all priced under ₹1,000.</p>
+        </div>
+        <div class="footer-col">
+            <h4>Shop</h4>
+            <a href="#/products">All Products</a>
+            <a href="#/products?category=Earrings">Earrings &amp; Jewellery</a>
+            <a href="#/products?category=Kitchen%20Utensils">Kitchen Essentials</a>
+            <a href="#/products?category=Storage%20Accessories">Home &amp; Storage</a>
+        </div>
+        <div class="footer-col">
+            <h4>Accounts</h4>
+            <a href="#/login/customer">Customer Login</a>
+            <a href="#/register/customer">Customer Register</a>
+            <a href="#/login/seller">Seller Login</a>
+            <a href="#/register/seller">Become a Seller</a>
+        </div>
+        <div class="footer-col">
+            <h4>Platform</h4>
+            <a href="#/admin/login">Admin Portal</a>
+            <span class="footer-note">Demo Payments Only · No Real Money</span>
+            <span class="footer-note">5% Flat Seller Commission</span>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>© 2026 MivoraShop. Built with Spring Boot, Hibernate, JDBC &amp; MySQL.</span>
+    </div>
+</footer>
+
+<div id="modalRoot" class="modal-backdrop hidden" onclick="if(event.target===this) closeModal()">
+    <div class="modal-card" id="modalCard"></div>
+</div>
+
+<div id="toastStack" class="toast-stack" aria-live="polite"></div>
+
+<script src="/js/api.js?v=4"></script>
+<script src="/js/views-public.js?v=4"></script>
+<script src="/js/views-customer.js?v=4"></script>
+<script src="/js/views-seller.js?v=4"></script>
+<script src="/js/views-admin.js?v=4"></script>
+<script src="/js/app.js?v=4"></script>
+</body>
+</html>
